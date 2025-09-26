@@ -1,3 +1,3 @@
 # New-Profile
 
-Go to [Link Text](https://github.com/Chrisrdeath)
+Go to [New Github Account](https://github.com/Chrisrdeath)
